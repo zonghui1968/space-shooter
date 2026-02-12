@@ -1,0 +1,8 @@
+# Space Shooter Game - Python依赖
+
+# 核心依赖
+pygame==2.5.2
+
+# 可选依赖（用于未来功能）
+# pygame-mixer==2.5.2  # 音效支持
+# pillow==10.0.0  # 图片加载
